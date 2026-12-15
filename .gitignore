@@ -1,0 +1,10 @@
+*.iso
+*.qcow2
+*.vmdk
+*.ova
+*.tar
+*passwords*
+client.keys
+*.pem
+*.key
+.env
